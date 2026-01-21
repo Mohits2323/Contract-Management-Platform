@@ -1,0 +1,168 @@
+:root {
+  --bg: #020617;
+  --glass: rgba(15, 23, 42, 0.7);
+  --border: rgba(148, 163, 184, 0.15);
+  --primary: #6366f1;
+  --success: #22c55e;
+  --danger: #ef4444;
+  --text: #e5e7eb;
+  --muted: #94a3b8;
+}
+
+/* RESET */
+* {
+  box-sizing: border-box;
+}
+
+/* BACKGROUND */
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  background:
+    radial-gradient(circle at top, #1e1b4b, transparent 60%),
+    radial-gradient(circle at bottom, #020617, transparent 60%),
+    var(--bg);
+  color: var(--text);
+}
+
+/* APP CONTAINER */
+.app {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+/* TITLE */
+h1 {
+  font-size: 2.4rem;
+  margin-bottom: 10px;
+  letter-spacing: 0.5px;
+}
+
+/* NAV BAR */
+nav {
+  display: flex;
+  gap: 14px;
+  margin: 30px 0;
+}
+
+nav button {
+  background: var(--glass);
+  backdrop-filter: blur(12px);
+  color: var(--text);
+  border: 1px solid var(--border);
+  padding: 12px 20px;
+  border-radius: 14px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+nav button:hover {
+  background: var(--primary);
+  box-shadow: 0 0 30px rgba(99, 102, 241, 0.35);
+  transform: translateY(-2px);
+}
+
+/* PAGES / CARDS */
+.page {
+  display: none;
+  background: var(--glass);
+  backdrop-filter: blur(18px);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.6);
+}
+
+/* HEADINGS */
+.page h2 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  font-size: 1.6rem;
+}
+
+/* INPUTS */
+input, select {
+  width: 260px;
+  background: rgba(2, 6, 23, 0.8);
+  color: var(--text);
+  border: 1px solid var(--border);
+  padding: 12px 14px;
+  border-radius: 12px;
+  margin-right: 10px;
+  margin-bottom: 12px;
+}
+
+/* PRIMARY BUTTON */
+button {
+  background: linear-gradient(135deg, #6366f1, #4f46e5);
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 14px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.25s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 40px rgba(99, 102, 241, 0.5);
+}
+
+/* LISTS */
+ul {
+  margin: 10px 0 20px;
+  padding-left: 20px;
+}
+
+li {
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+
+/* TABLE */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  text-align: left;
+  font-size: 0.8rem;
+  color: var(--muted);
+  padding: 12px;
+  border-bottom: 1px solid var(--border);
+}
+
+td {
+  padding: 14px 12px;
+  border-bottom: 1px solid var(--border);
+}
+
+/* STATUS BADGES */
+.badge {
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 0.7rem;
+  font-weight: 600;
+}
+
+.CREATED { background: #334155; }
+.APPROVED { background: #2563eb; }
+.SENT { background: #0ea5e9; }
+.SIGNED { background: #16a34a; }
+.LOCKED { background: #475569; }
+.REVOKED { background: #7f1d1d; }
+
+/* ACTION BUTTONS */
+.action-btn {
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  margin-right: 8px;
+}
+
+.revoke-btn {
+  background: linear-gradient(135deg, #ef4444, #b91c1c);
+}

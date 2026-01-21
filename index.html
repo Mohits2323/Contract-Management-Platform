@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Contract Management Platform</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="app">
+
+  <h1>Contract Management Platform</h1>
+
+  <nav>
+    <button onclick="show('dashboard')">Dashboard</button>
+    <button onclick="show('blueprint')">Create Blueprint</button>
+    <button onclick="show('contract')">Create Contract</button>
+  </nav>
+
+  <!-- Blueprint -->
+  <section id="blueprint" class="page">
+    <h2>Create Blueprint</h2>
+    <input id="bpName" placeholder="Blueprint name" />
+    <br><br>
+
+    <input id="fieldLabel" placeholder="Field label" />
+    <select id="fieldType">
+      <option>Text</option>
+      <option>Date</option>
+      <option>Checkbox</option>
+      <option>Signature</option>
+    </select>
+    <button onclick="addField()">Add Field</button>
+
+    <ul id="fieldList"></ul>
+    <button onclick="saveBlueprint()">Save Blueprint</button>
+
+    <h3>Saved Blueprints</h3>
+    <ul id="blueprintList"></ul>
+  </section>
+
+  <!-- Contract -->
+  <section id="contract" class="page">
+    <h2>Create Contract</h2>
+    <select id="blueprintSelect"></select>
+    <button onclick="createContract()">Create Contract</button>
+  </section>
+
+  <!-- Dashboard -->
+  <section id="dashboard" class="page">
+    <h2>Contract Dashboard</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Blueprint</th>
+          <th>Status</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="contractTable"></tbody>
+    </table>
+  </section>
+
+  <script src="app.js"></script>
+</div>
+</body>
+</html>
